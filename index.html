@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegance Perfumes</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+    }
+
+    header{
+      background:linear-gradient(90deg,#111,#7b2cbf);
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    header h1{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    .container{
+      width:90%;
+      margin:40px auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .info{
+      padding:20px;
+    }
+
+    .info h2{
+      color:#7b2cbf;
+      margin-bottom:10px;
+    }
+
+    .preco{
+      font-size:24px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .dados{
+      line-height:1.8;
+    }
+
+    .btn{
+      display:block;
+      text-align:center;
+      width:100%;
+      margin-top:20px;
+      padding:12px;
+      border:none;
+      background:#25D366;
+      color:white;
+      border-radius:8px;
+      font-size:16px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#1ebe5d;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    /* BOTÃO WHATSAPP FIXO */
+    .whatsapp-fixo{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:white;
+      width:65px;
+      height:65px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:32px;
+      text-decoration:none;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+      transition:0.3s;
+    }
+
+    .whatsapp-fixo:hover{
+      transform:scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Elegance Perfumes</h1>
+    <p>Perfumes sofisticados para você</p>
+  </header>
+
+  <section class="container">
+
+    <!-- PERFUME 1 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1000" alt="Perfume">
+
+      <div class="info">
+        <h2>Luxury Gold</h2>
+
+        <div class="preco">R$ 399,90</div>
+
+        <div class="dados">
+          <p><strong>Loja:</strong> Elegance Perfumes</p>
+          <p><strong>Rua:</strong> Rua das Palmeiras</p>
+          <p><strong>Número:</strong> 250</p>
+          <p><strong>Vendedora:</strong> Ana Beatriz</p>
+          <p><strong>WhatsApp:</strong> (11) 99999-1111</p>
+        </div>
+
+        <a 
+          class="btn" 
+          href="https://wa.me/5511999991111?text=Olá,%20tenho%20interesse%20no%20perfume%20Luxury%20Gold"
+          target="_blank"
+        >
+          Comprar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- PERFUME 2 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1000" alt="Perfume">
+
+      <div class="info">
+        <h2>Royal Essence</h2>
+
+        <div class="preco">R$ 549,90</div>
+
+        <div class="dados">
+          <p><strong>Loja:</strong> Paris Aroma</p>
+          <p><strong>Rua:</strong> Avenida Paulista</p>
+          <p><strong>Número:</strong> 900</p>
+          <p><strong>Vendedora:</strong> Juliana Souza</p>
+          <p><strong>WhatsApp:</strong> (11) 98888-2222</p>
+        </div>
+
+        <a 
+          class="btn" 
+          href="https://wa.me/5511988882222?text=Olá,%20tenho%20interesse%20no%20perfume%20Royal%20Essence"
+          target="_blank"
+        >
+          Comprar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- PERFUME 3 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?q=80&w=1000" alt="Perfume">
+
+      <div class="info">
+        <h2>Black Diamond</h2>
+
+        <div class="preco">R$ 699,90</div>
+
+        <div class="dados">
+          <p><strong>Loja:</strong> Diamond Perfumes</p>
+          <p><strong>Rua:</strong> Rua Augusta</p>
+          <p><strong>Número:</strong> 1200</p>
+          <p><strong>Vendedora:</strong> Camila Oliveira</p>
+          <p><strong>WhatsApp:</strong> (11) 97777-3333</p>
+        </div>
+
+        <a 
+          class="btn" 
+          href="https://wa.me/5511977773333?text=Olá,%20tenho%20interesse%20no%20perfume%20Black%20Diamond"
+          target="_blank"
+        >
+          Comprar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Elegance Perfumes - Todos os direitos reservados</p>
+  </footer>
+
+  <!-- BOTÃO WHATSAPP ONLINE -->
+  <a 
+    class="whatsapp-fixo"
+    href="https://wa.me/5511999991111"
+    target="_blank"
+    title="Falar no WhatsApp"
+  >
+    💬
+  </a>
+
+</body>
+</html>
